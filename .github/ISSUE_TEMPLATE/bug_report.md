@@ -13,7 +13,7 @@ A clear description of what the bug is.
 ## Environment
 
 - **Browser:** Chrome / Edge / Firefox
-- **Extension Version:** (e.g., 1.0.1)
+- **Extension Version:** (e.g., 1.0.2 on Chrome, or 1.0.1 on Edge or Firefox)
 - **Page URL or type:** (e.g., a public site, localhost, or a staging URL)
 - **Mockup source:** PNG / JPG / WebP / Figma clipboard paste
 
