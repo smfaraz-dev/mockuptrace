@@ -1,6 +1,6 @@
 # MockupTrace
 
-**Pixel-perfect Figma and design mockup overlay for Chrome and Edge.**
+**Pixel-perfect Figma and design mockup overlay for Chrome, Edge, and Firefox.**
 
 A browser extension that floats your design mockup on top of the live website you built, like tracing paper. Slide the opacity, nudge by 1px, or switch to Difference mode to check whether the coded page matches the design. No account, no ads, no tracking.
 
@@ -16,11 +16,11 @@ A browser extension that floats your design mockup on top of the live website yo
 
 ## Install
 
-MockupTrace is live on the Chrome Web Store and Microsoft Edge Add-ons. Firefox is coming soon.
+MockupTrace is live on the Chrome Web Store, Microsoft Edge Add-ons, and Firefox Add-ons.
 
 - [**Chrome Web Store**](https://chromewebstore.google.com/detail/mockuptrace/obhogjkjhkjkmlhceombmmghokkepnmf)
 - [**Microsoft Edge Add-ons**](https://microsoftedge.microsoft.com/addons/detail/eeeegmiapjnochgbljbfabjcbjkedecd)
-- **Firefox Add-ons:** Coming soon (under Mozilla review)
+- [**Firefox Add-ons**](https://addons.mozilla.org/en-US/firefox/addon/mockuptrace/)
 
 ---
 
